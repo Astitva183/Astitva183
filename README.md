@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:1a1b27,100:7aa2f7&text=Astitva%20Singh&fontColor=c0caf5&fontSize=52&fontAlignY=36&desc=ISE%20%40%20MSRIT%20%C2%B7%20Bengaluru&descSize=16&descAlignY=56&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=building+in+the+terminal+%E2%80%94+nvim+%2B+ghostty;compilers+%C2%B7+AI+tools+%C2%B7+web+apps;currently%3A+C%2C+DSA+%26+Codeforces" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=building+in+the+terminal+%E2%80%94+nvim+%2B+ghostty;compilers+%C2%B7+AI+tools+%C2%B7+web+apps;rooting+android+phones+for+fun;currently%3A+C%2C+DSA+%26+Codeforces" alt="typing" />
 
 </div>
 
@@ -10,9 +10,22 @@
 
 - 🎓 First-year **Information Science & Engineering** student at **MSRIT**
 - 🧩 Operations Advisor, **Innovation & Design Thinking (IDT)** team
+- ✈️ **Air Force brat** and 🏀 **basketball player**
 - 📚 Learning C, DSA & CS fundamentals through **CS50x** and **Codeforces**
 - ⚛️ Exploring **TypeScript, React & Tailwind**
-- 📱 Tinkering with Android: custom ROMs, Magisk, LSPosed, ADB debloats
+
+### 📱 root access
+
+I love rooting phones. I've rooted and tinkered with a lot of Android devices: flashing custom ROMs, running **Magisk**, **Zygisk** and **LSPosed** modules, debloating over **ADB** and tuning settings until everything feels instant.
+
+<p>
+  <img src="https://img.shields.io/badge/Android-1a1b27?style=for-the-badge&logo=android&logoColor=3DDC84" />
+  <img src="https://img.shields.io/badge/LineageOS-1a1b27?style=for-the-badge&logo=lineageos&logoColor=7aa2f7" />
+  <img src="https://img.shields.io/badge/Magisk-1a1b27?style=for-the-badge&logo=magisk&logoColor=00AF9C" />
+  <img src="https://img.shields.io/badge/Zygisk-1a1b27?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LSPosed-1a1b27?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ADB-1a1b27?style=for-the-badge&logo=android&logoColor=7aa2f7" />
+</p>
 
 ### 🚀 projects
 
@@ -35,9 +48,16 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Astitva183&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&langs_count=6" />
 </p>
 
-### 🎮 offline
+### 🏀 off the keyboard
 
-🏀 basketball · 🏃 running · ♟️ [chess.com/Dark_rider183](https://www.chess.com/member/Dark_rider183) · ⌨️ Monkeytype<br/>
-🗡️ Ghost of Tsushima · Baldur's Gate 3 · AC Shadows · 📺 Cyberpunk: Edgerunners · Demon Slayer
+<table>
+  <tr>
+    <td align="center">🏀<br/><b>basketball</b></td>
+    <td align="center">🏃<br/><b>running</b></td>
+    <td align="center">♟️<br/><a href="https://www.chess.com/member/Dark_rider183"><b>chess</b></a></td>
+    <td align="center">⌨️<br/><b>monkeytype</b></td>
+    <td align="center">📺<br/><b>Edgerunners · Demon Slayer</b></td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1a1b27,100:7aa2f7&section=footer" width="100%" />
