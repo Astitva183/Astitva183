@@ -9,14 +9,13 @@
 ### <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" /> hey, i'm astitva
 
 - 🎓 First-year **Information Science & Engineering** student at **MSRIT**
-- 🧩 Operations Advisor, **Innovation & Design Thinking (IDT)** team
 - ✈️ **Air Force brat** and 🏀 **basketball player**
-- 📚 Learning C, DSA & CS fundamentals through **CS50x** and **Codeforces**
-- ⚛️ Exploring **TypeScript, React & Tailwind**
+- 📚 Learning C, DSA & CS fundamentals through **CS50x** and **Ecploring**
+- ⚛️ Exploring **literally everything, i just jump onto everything whatever I can see, as my seniors told me to explore, and its geneuinly very fun**
 
-### 📱 root access
+### 📱 root access (RIP banking)
 
-I love rooting phones. I've rooted and tinkered with a lot of Android devices: flashing custom ROMs, running **Magisk**, **Zygisk** and **LSPosed** modules, debloating over **ADB** and tuning settings until everything feels instant.
+I love rooting phones. I've rooted and tinkered with a lot of Android devices, Samsung, Redmi, One plus, and temp rooted some: flashing custom ROMs, running **Magisk**, **Zygisk** and **LSPosed** modules, I love debloating over **ADB** and clearing off my parents phone and scan the deep working and background activity with ADB. 
 
 <p>
   <img src="https://img.shields.io/badge/Android-1a1b27?style=for-the-badge&logo=android&logoColor=3DDC84" />
