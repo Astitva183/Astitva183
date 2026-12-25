@@ -36,6 +36,17 @@ I love rooting phones. I've rooted and tinkered with a lot of Android devices, S
 | [**formpilot**](https://github.com/Astitva183/form-autopilot) | CLI that inspects any public Google Form and fills it automatically |
 | **Privora** | 🔒 in the works |
 
+### 🌍 open source
+
+Pull requests I've had merged into other people's projects:
+
+| | |
+|---|---|
+| [**ratatui**](https://github.com/ratatui/ratatui) | Fixed the `row!` macro so it compiles in apps that only depend on `ratatui` · [#3057](https://github.com/ratatui/ratatui/pull/3057) |
+| [**clickity**](https://github.com/frypan05/clickity) | Fixed the "Start with macOS" menu item so clicking it turns the setting on and off · [#7](https://github.com/frypan05/clickity/pull/7) |
+
+[**all my merged PRs →**](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAstitva183+-user%3AAstitva183&type=pullrequests)
+
 ### 🛠️ toolbox
 
 <p align="center">
